@@ -14,11 +14,16 @@
     - [ ] Drag and drop
   - [ ] Error handling
   - [ ] Test coverage
-- [ ] Entity-Relationship Model
+- [ ] **Entity-Relationship Model**
   - [ ] Its canvas
   - [ ] Rules
   - [ ] Saving
   - [ ] Loading
+- [ ] CI/CD Pipelines
+  - [ ] Testing
+  - [ ] Deploy
+    - [ ] Homol
+    - [ ] Prod
 - [ ] User authentication system
 - [ ] Basic UI guidelines
 - [ ] Documentation and tutorials
