@@ -1,0 +1,22 @@
+# Milestone 1: Initial Release
+- [ ] Basic project setup
+  - [ ] Technologies definition
+  - [ ] Minimal Docker configuration
+  - [ ] Home page
+- [ ] Implement core functionalities
+  - [ ] Project CRUD
+   - [ ] Create
+   - [ ] Read
+   - [ ] Update
+   - [ ] Delete
+  - [ ] Canvas (basics)
+   - [ ] Components
+   - [ ] Drag and drop
+- [ ] Entity-Relationship Model
+  - [ ] Its canvas
+  - [ ] Rules
+  - [ ] Saving
+  - [ ] Loading
+- [ ] User authentication system
+- [ ] Basic UI guidelines
+- [ ] Documentation and tutorials
