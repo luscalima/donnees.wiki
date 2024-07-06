@@ -12,6 +12,8 @@
   - [ ] Canvas (basics)
     - [ ] Components
     - [ ] Drag and drop
+  - [ ] Error handling
+  - [ ] Test coverage
 - [ ] Entity-Relationship Model
   - [ ] Its canvas
   - [ ] Rules
