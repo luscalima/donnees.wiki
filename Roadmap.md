@@ -2,7 +2,8 @@
 - [ ] Basic project setup
   - [ ] Technologies definition
   - [ ] Minimal Docker configuration
-  - [ ] Home page
+  - [ ] Code and commit linting
+- [ ] Home page
 - [ ] Implement core functionalities
   - [ ] Project CRUD
     - [ ] Create
