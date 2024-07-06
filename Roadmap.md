@@ -5,13 +5,13 @@
   - [ ] Home page
 - [ ] Implement core functionalities
   - [ ] Project CRUD
-   - [ ] Create
-   - [ ] Read
-   - [ ] Update
-   - [ ] Delete
+    - [ ] Create
+    - [ ] Read
+    - [ ] Update
+    - [ ] Delete
   - [ ] Canvas (basics)
-   - [ ] Components
-   - [ ] Drag and drop
+    - [ ] Components
+    - [ ] Drag and drop
 - [ ] Entity-Relationship Model
   - [ ] Its canvas
   - [ ] Rules
